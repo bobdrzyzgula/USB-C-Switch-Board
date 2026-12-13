@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location('m', os.path.join(HERE, 'make_schematic.py'))
 m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 
-COMMENT = {'Device:R': 'Resistor 0603 {v}', 'Device:C': 'Capacitor 0603 {v}', 'Device:LED': 'LED 0603 {v}'}
+COMMENT = {'Device:R': 'Resistor 0603 {v}', 'Device:C': 'Capacitor 0603 {v}', 'Device:LED': 'LED {v}'}
 rows = collections.OrderedDict()
 for ref, lib, val, pins, fp, props in m.sch.comps:
     if ref.startswith(('#', 'H', 'SW')): continue

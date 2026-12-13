@@ -49,7 +49,7 @@ you can mark the board.
 
 ## Parts
 
-JLCPCB assembles everything except SW1 (`bom_jlcpcb.csv` lists the LCSC numbers):
+JLCPCB assembles everything except SW1 (`bom_jlcpcb.csv` lists the LCSC numbers). Only U1 and the USB-C receptacles are JLCPCB "extended" parts:
 
 | Ref | Part | LCSC |
 |---|---|---|
@@ -62,7 +62,7 @@ JLCPCB assembles everything except SW1 (`bom_jlcpcb.csv` lists the LCSC numbers)
 | R7, R8 | 1k 0603 (LEDs) | C21190 |
 | C1, C3 | 1 µF 0603 | C15849 |
 | C2 | 100 nF 0603 | C14663 |
-| D1 | green LED 0603 (ON) | C12624 |
+| D1 | green LED 0805 (ON), KENTO KT-0805G, a JLCPCB basic part | C2297 |
 | D2 | red LED 0603 (FAULT) | C2286 |
 
 **Solder yourself:** SW1, an **E-Switch EG4208A** (4PDT slide, right angle, 6 mm actuator; DigiKey EG1949-ND). The EG4208 is the same switch with a 4 mm actuator and fits the same holes.
@@ -143,7 +143,7 @@ and exits 1.
 
 ## Checks on the current design
 
-- **DRC:** no clearance, connection or courtyard errors. One warning remains: a bracket hole has a single thermal spoke on the back. The command-line DRC also reports KiCad's standard footprint libraries as missing, which is just how it's set up here.
+- **DRC:** no errors or warnings. The command-line DRC does report KiCad's standard footprint libraries as missing, which is just how it's set up here.
 - **Board against schematic:** `check_board.py` and `check_netlist.py` both pass. There are 16 nets and no single-pin nets.
 - **Clearances:** 0.2 mm copper to copper, 0.5 mm copper to the board edge.
 - **Tracks:** 0.8 mm for 5 V wherever there's room. Vias are 0.6 mm with 0.3 mm holes.

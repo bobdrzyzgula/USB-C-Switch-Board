@@ -33,7 +33,7 @@ sch.sheet('USB-C inline switch', 'usb_c_switch.kicad_sch')
 
 FP = dict(
     R='Resistor_SMD:R_0603_1608Metric', C='Capacitor_SMD:C_0603_1608Metric',
-    LED='LED_SMD:LED_0603_1608Metric', USBC='Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12',
+    LED='LED_SMD:LED_0603_1608Metric', LED0805='LED_SMD:LED_0805_2012Metric', USBC='Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12',
     SOT='Package_TO_SOT_SMD:SOT-23-6', SW='USB_switch:SW_E-Switch_EG4208A_4PDT_Angled',
     HOLE='MountingHole:MountingHole_3.2mm_M3',
 )
@@ -77,7 +77,7 @@ c('C3', '1uF', (176.53, 92.71), 'VBUS_OUT', 'GND', 'C15849')
 # indicators
 r('R7', '1k', (199.39, 44.45), 'VBUS_OUT', 'LED_ON', 'C21190')
 sch.add('D1', 'Device:LED', 'green ON', (199.39, 76.2), {'1': 'GND', '2': 'LED_ON'},
-        footprint=FP['LED'], props={'LCSC': 'C12624'}, rot=90)
+        footprint=FP['LED0805'], props={'LCSC': 'C2297'}, rot=90)   # JLCPCB basic part
 r('R8', '1k', (213.36, 44.45), 'VBUS_IN', 'LED_FLT', 'C21190')
 sch.add('D2', 'Device:LED', 'red FAULT', (213.36, 76.2), {'1': 'FAULT', '2': 'LED_FLT'},
         footprint=FP['LED'], props={'LCSC': 'C2286'}, rot=90)

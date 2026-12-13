@@ -1,7 +1,7 @@
 (kicad_sch
   (version 20230121)
   (generator eeschema)
-  (uuid "ea892a40-6d5f-43ed-bbc3-2cf15eb504c7")
+  (uuid "2027f828-bec8-4dac-9890-6d283d6367e2")
   (paper "A4")
   (title_block
     (title "USB-C inline switch")
@@ -1161,7 +1161,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d8711d85-43de-4354-b888-129465370724")
+    (uuid "315ac90d-199a-4363-b21e-3d8c559982c8")
     (property "Reference" "J1"
       (at 30.48 82.55 0)
       (effects
@@ -1188,38 +1188,38 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "A1"
-      (uuid "8c69ee13-a27b-41c0-937d-9abbf9a3ece6"))
+      (uuid "05ce3999-6b44-4547-85ea-ffe75d600aa4"))
     (pin "A12"
-      (uuid "48eced9c-7807-4302-be45-e73b36ed8b0d"))
+      (uuid "c0eef34d-00f3-4d07-8a9c-61112b542229"))
     (pin "A4"
-      (uuid "b96f80dc-f149-4799-a0a4-8a32392eb6ff"))
+      (uuid "f912149d-6c61-458f-a751-1ff42fa366c1"))
     (pin "A5"
-      (uuid "8dbc13dc-abd0-45c8-b6a9-7d8d6e08d0c9"))
+      (uuid "a5313c3f-c2e9-4a93-b9b5-02cead77d6dd"))
     (pin "A6"
-      (uuid "f2633fc3-9727-4022-8ecc-167637a7e086"))
+      (uuid "ed31cb77-2057-450c-adb0-02fea1606728"))
     (pin "A7"
-      (uuid "51044ef6-4fc2-4876-a622-41494ef95980"))
+      (uuid "7649dd07-f686-4921-abca-ce294da92a56"))
     (pin "A9"
-      (uuid "61db8338-c60b-4ffd-8f50-dd1c9a80eec9"))
+      (uuid "1da87b59-d1d4-4541-9376-8e58c4d79965"))
     (pin "B1"
-      (uuid "354d80e8-2bc4-4a92-b1cb-caeb1356e422"))
+      (uuid "5edab454-0f0e-419c-9bf1-d1228271427e"))
     (pin "B12"
-      (uuid "c28552e2-7700-4710-a6b2-09ed55dba398"))
+      (uuid "f7ac748c-0565-4dc6-8dd1-6b37da5351e0"))
     (pin "B4"
-      (uuid "bb1b752c-08f6-455c-9d92-67ecdcfc188b"))
+      (uuid "0db47847-2268-428c-9ee1-33388fde071f"))
     (pin "B5"
-      (uuid "8cad271a-f2ad-4094-b77c-fec5b62d4c04"))
+      (uuid "078188d0-71ed-4626-b1c2-5b7b3c2eddb3"))
     (pin "B6"
-      (uuid "09da5efd-e1a4-4eb3-bebe-3be1f8a2573e"))
+      (uuid "799771ff-2fd6-416f-9582-84c093672b94"))
     (pin "B7"
-      (uuid "3475f134-6d1b-4d7f-bd11-010280355935"))
+      (uuid "29affd50-6aab-4e2c-ad11-18ca4637d960"))
     (pin "B9"
-      (uuid "ce3e805e-37e6-4143-98bd-05d49089f85e"))
+      (uuid "885f0cc1-3f9d-47aa-aec3-d73abaee47d0"))
     (pin "S1"
-      (uuid "08eeb396-0b71-4da9-9ded-cc53f40a59a9"))
+      (uuid "9f78268d-9024-4833-86a9-2dae6ac495ba"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "J1")
           (unit 1)))))
   (global_label "GND"
@@ -1230,7 +1230,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "78e5ad0c-b5f7-4028-ad5b-eabd9071483a")
+    (uuid "a3876f57-d11c-44ba-bebd-42fe405c6143")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 30.48 124.46 0)
       (effects
@@ -1245,7 +1245,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "29de46af-7890-4cd5-9120-266bb94e4651")
+    (uuid "a7ff080f-d960-4aa7-b66c-fc565014bc4c")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 86.36 0)
       (effects
@@ -1260,7 +1260,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8b8855b9-0966-44ae-992d-b0cd2e604cbc")
+    (uuid "10d138e2-51cd-4bdc-8694-4630b77300e2")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 91.44 0)
       (effects
@@ -1275,7 +1275,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "180719c1-29ad-45c6-bd0d-8ae336818e32")
+    (uuid "ddcbd401-9c93-43d5-ab22-64e35bd624bb")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 104.14 0)
       (effects
@@ -1290,7 +1290,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "f5e39d4e-c8ab-429e-9cac-c489094bb0ff")
+    (uuid "db5c0f8d-8de8-4c23-a57a-48e31ed05523")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 99.06 0)
       (effects
@@ -1305,7 +1305,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e96b2ef1-79c7-4261-ba03-57a4b2b3ca8b")
+    (uuid "87e0c3d3-5845-4397-9eb0-4427613f4595")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 93.98 0)
       (effects
@@ -1320,7 +1320,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ef7fe916-e82c-45d5-ac2a-6f5e356817ae")
+    (uuid "74213102-f30e-4a98-aa4c-9dc7aa6e94b5")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 106.68 0)
       (effects
@@ -1335,7 +1335,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a8fa4a16-65f9-4f1b-8804-bea980a5b83f")
+    (uuid "d8f771ec-afcd-46f7-91dd-b97027ee2023")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 45.72 101.6 0)
       (effects
@@ -1350,7 +1350,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ca438f28-7ce7-4ac3-ae41-773013eb0fbd")
+    (uuid "ac31cca4-f883-4749-a9b6-226c55df44da")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 22.86 124.46 0)
       (effects
@@ -1363,7 +1363,7 @@
       (font
         (size 1.8 1.8))
       (justify left bottom))
-    (uuid "6a22cd7b-de35-4622-9237-a9d413cc04b6"))
+    (uuid "6b730ab2-3178-4f34-99f7-6b3cceadf6fe"))
   (symbol
     (lib_id "Device:R")
     (at 68.58 132.08 0)
@@ -1371,7 +1371,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "810b7f2b-1366-4ff4-8707-8a9f5395c2a6")
+    (uuid "e0542c1f-69be-4ce0-be66-7729299cc6dd")
     (property "Reference" "R1"
       (at 68.58 118.11 0)
       (effects
@@ -1398,12 +1398,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "f1431859-7659-487b-bdf3-3ce2d245cc02"))
+      (uuid "e5b6708f-9c9e-40f5-a173-36d43d643315"))
     (pin "2"
-      (uuid "6004a64e-b093-404c-960d-61145f5ae566"))
+      (uuid "f1ccf2f5-d4a3-4e5c-83c6-a3624599159c"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R1")
           (unit 1)))))
   (global_label "CC1_IN"
@@ -1414,7 +1414,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c4eac490-8af4-404f-84ff-59219d118f91")
+    (uuid "79d7262e-e33d-4d6d-a649-cb849b641e40")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 68.58 128.27 0)
       (effects
@@ -1429,7 +1429,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "7b11bd47-410c-4a95-aabf-75973bd7aebf")
+    (uuid "e0678880-aad6-4d93-8156-dffd9b9df3aa")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 68.58 135.89 0)
       (effects
@@ -1443,7 +1443,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4b3a93d7-4f53-4fcc-8bed-2d04515d686b")
+    (uuid "61f8bab8-5d0b-4ccb-9cdc-7ad85c31f8cd")
     (property "Reference" "R2"
       (at 78.74 118.11 0)
       (effects
@@ -1470,12 +1470,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "0e3bfbf2-bad0-4cd2-beb7-d9212bc7af31"))
+      (uuid "3c1b75f0-94be-4b5b-92f6-f79100a3b052"))
     (pin "2"
-      (uuid "b0134a23-db15-4525-84e2-32058de1e6f0"))
+      (uuid "47f0ea61-f9b1-47f2-9fa3-1fd1cac62802"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R2")
           (unit 1)))))
   (global_label "CC2_IN"
@@ -1486,7 +1486,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "5314fdf0-f4e1-484f-8bee-3a3b9e56e5c9")
+    (uuid "32a06dfb-5db7-46d3-b962-e1314177ef72")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 78.74 128.27 0)
       (effects
@@ -1501,7 +1501,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "53e51068-94e4-4100-bedf-aaf483c817a8")
+    (uuid "f2c6e42e-bf2a-4db9-8e92-a8b0535af923")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 78.74 135.89 0)
       (effects
@@ -1514,7 +1514,7 @@
       (font
         (size 1.27 1.27))
       (justify left bottom))
-    (uuid "e8c6cd6c-9d0f-44ea-b817-015e51cc0c0e"))
+    (uuid "554c18a9-15ae-47e9-89a8-e6ef7750c826"))
   (symbol
     (lib_id "Device:C")
     (at 91.44 132.08 0)
@@ -1522,7 +1522,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "8d54f1ac-1757-485f-b075-a0a4d50be609")
+    (uuid "43e1f105-2b9e-4f0c-9fc8-311d503aa80c")
     (property "Reference" "C1"
       (at 91.44 118.11 0)
       (effects
@@ -1549,12 +1549,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "a19306e0-b2da-4cd0-a3ab-02d034d72328"))
+      (uuid "fa0da6c6-06e6-4db3-af7c-8305b579ec6b"))
     (pin "2"
-      (uuid "42754939-515a-4548-94d5-c9e9e34a46eb"))
+      (uuid "b4b03bdb-bd4d-42ca-b5b5-21985c1ff1da"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "C1")
           (unit 1)))))
   (global_label "VBUS_IN"
@@ -1565,7 +1565,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "561639ec-ef65-4009-85c4-32cc40fea324")
+    (uuid "e196ed35-9d87-4a5d-ba71-dd5d40d84224")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 91.44 128.27 0)
       (effects
@@ -1580,7 +1580,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "170c47bb-1db6-4e81-a188-3e065c302a55")
+    (uuid "b4e6520e-8beb-403c-b87c-f8db2c0c98d4")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 91.44 135.89 0)
       (effects
@@ -1594,7 +1594,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5dd61432-21c5-41ef-83da-2ffa3444c268")
+    (uuid "39681957-7e13-45d4-bdb6-4031ec81d904")
     (property "Reference" "C2"
       (at 101.6 118.11 0)
       (effects
@@ -1621,12 +1621,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "e51fb7d3-6322-46be-a56c-75e9d3ca6194"))
+      (uuid "6f7aeb42-ca50-4357-bb4b-6666da3c2ec4"))
     (pin "2"
-      (uuid "8cc6718c-34c9-46a8-af6c-e506453bb4c2"))
+      (uuid "1217f877-48ad-4512-ba3a-d33a31c44d24"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "C2")
           (unit 1)))))
   (global_label "VBUS_IN"
@@ -1637,7 +1637,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fee5377b-c348-4e6b-a2b9-2e9e041adb82")
+    (uuid "16b26023-c3aa-4dc5-83f3-be14d1620fa5")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 101.6 128.27 0)
       (effects
@@ -1652,7 +1652,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "99deb139-c74d-4e32-9107-7ad0a4e59ab7")
+    (uuid "5f7d8423-781f-4ebe-b6b9-5136804bec08")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 101.6 135.89 0)
       (effects
@@ -1666,7 +1666,7 @@
     (in_bom no)
     (on_board no)
     (dnp no)
-    (uuid "aacfdf76-7c5a-46ce-9f94-40e0a03fd105")
+    (uuid "612ea9a7-c5dc-49b9-b35f-0e15921937d3")
     (property "Reference" "#FLG01"
       (at 63.5 168.91 0)
       (effects
@@ -1688,10 +1688,10 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "98619f09-d5af-4ee3-a37a-7832bf616d23"))
+      (uuid "ef143856-8a8e-457d-8dea-543fbaa6df5e"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "#FLG01")
           (unit 1)))))
   (global_label "VBUS_IN"
@@ -1702,7 +1702,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "300de2a7-2936-4ece-897b-20f50ebc48b7")
+    (uuid "d4a80919-23c8-46bc-b3ab-a9c7628ae865")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 63.5 172.72 0)
       (effects
@@ -1716,7 +1716,7 @@
     (in_bom no)
     (on_board no)
     (dnp no)
-    (uuid "374e1286-1b12-41c9-b8fd-e4e88236d139")
+    (uuid "bb97f055-9095-4731-97f0-994872a21356")
     (property "Reference" "#FLG02"
       (at 78.74 168.91 0)
       (effects
@@ -1738,10 +1738,10 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "e745b139-cb84-4e18-9889-4d4c37df80f6"))
+      (uuid "8a5a423b-341d-4d9e-8a8f-7b03ff7aa66f"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "#FLG02")
           (unit 1)))))
   (global_label "GND"
@@ -1752,7 +1752,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "834132db-7bf3-4fc5-8dee-c457638625e8")
+    (uuid "18ecce52-2601-4c90-8570-a79f34522d84")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 78.74 172.72 0)
       (effects
@@ -1766,7 +1766,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ee2559e7-ce19-4306-84e1-a9b1b535f22f")
+    (uuid "46e25e17-b125-49e9-8794-1a19db340376")
     (property "Reference" "U1"
       (at 148.59 60.96 0)
       (effects
@@ -1793,20 +1793,20 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "66463189-66c3-4ecb-bdc7-cc1674d3bff9"))
+      (uuid "858fa04f-89ac-4c32-a141-ad5b6c528a85"))
     (pin "3"
-      (uuid "5fec3661-ce3a-4df3-9f33-4d5da20b7f6d"))
+      (uuid "4a3707b8-b2cf-4ad9-a440-23d02e383a7c"))
     (pin "5"
-      (uuid "eed79b1e-7fa6-458b-9eea-46034b80e2bd"))
+      (uuid "f49ee871-9fca-4e33-94cc-440a39f789bf"))
     (pin "6"
-      (uuid "9296220a-d634-43ca-924b-cff90e8f64f6"))
+      (uuid "cdae93ec-0ce8-4bd8-898d-51fc0a3fd3f8"))
     (pin "4"
-      (uuid "1f71a7bb-a244-43ef-a03c-a7e299208a98"))
+      (uuid "2298405f-6bcc-4232-91c1-706c1fc5c2a6"))
     (pin "2"
-      (uuid "66cf7dec-01e1-48bc-a54c-6fc9436677cb"))
+      (uuid "68fc6f42-4836-4b0d-b96a-2cd74005c569"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "U1")
           (unit 1)))))
   (global_label "VBUS_IN"
@@ -1817,7 +1817,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ac9700a4-0754-4550-87e8-779a9b7f6dfa")
+    (uuid "921b9e75-68a1-4722-87d4-15f0093640f7")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 138.43 64.77 0)
       (effects
@@ -1832,7 +1832,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "06d9e81d-32f5-4b7f-a2a5-79ac055721cb")
+    (uuid "5d9aedfb-6fb9-4d11-8419-73ff0907c303")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 138.43 69.85 0)
       (effects
@@ -1847,7 +1847,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "74695d44-5b01-4c3e-82cc-ba09bb6d2435")
+    (uuid "1f679222-5ad5-4fee-893d-da318407bb59")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 138.43 74.93 0)
       (effects
@@ -1862,7 +1862,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "621fb251-a3cb-413e-8e56-8ea0e9df36bf")
+    (uuid "d38af789-4623-43df-8b14-7bd8f70d5b2f")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 158.75 64.77 0)
       (effects
@@ -1877,7 +1877,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "045b57aa-f82e-4589-b422-b43286fb9771")
+    (uuid "6cb50ac4-7b3b-4340-86be-859329724243")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 158.75 69.85 0)
       (effects
@@ -1892,7 +1892,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "243023ea-8528-4f84-959b-8f2cf1556143")
+    (uuid "a21cfb6b-9ee0-4e1c-bf7f-6925ab093948")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 148.59 80.01 0)
       (effects
@@ -1906,7 +1906,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "76033d89-884f-4a85-b668-125a4a745db2")
+    (uuid "a56b585d-1ca7-430c-967e-42ad4d554465")
     (property "Reference" "R5"
       (at 125.73 78.74 0)
       (effects
@@ -1933,12 +1933,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "af557c6f-1aeb-482b-8150-906204ceb6fc"))
+      (uuid "8ed8bc92-9ef0-4b8e-99f0-6e3f385930fc"))
     (pin "2"
-      (uuid "d9f521c1-5b02-444f-b2b2-01d94f9c58ba"))
+      (uuid "484dd81f-53d9-4efe-9e66-caa4c87c0e06"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R5")
           (unit 1)))))
   (global_label "ILIM"
@@ -1949,7 +1949,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "770da4fe-feb3-46ed-9f0a-c98a4648fd65")
+    (uuid "a818bddb-5414-4508-a668-f5f09b13a48c")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 125.73 88.9 0)
       (effects
@@ -1964,7 +1964,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "a04fc799-94ae-45f1-9208-5330f0332fea")
+    (uuid "12fae139-7e6c-47b0-b171-ae42ae3a3773")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 125.73 96.52 0)
       (effects
@@ -1977,7 +1977,7 @@
       (font
         (size 1.27 1.27))
       (justify left bottom))
-    (uuid "fe033c22-7667-4187-bcac-c45036e018b2"))
+    (uuid "669aa970-f427-436e-b17c-2286f187ed83"))
   (symbol
     (lib_id "Device:R")
     (at 135.89 92.71 0)
@@ -1985,7 +1985,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6d27b0d3-b8cb-4dd7-a4e9-0d2b265c946b")
+    (uuid "ccee6f2e-3b3c-4219-bbdf-0d8f15c3fb37")
     (property "Reference" "R6"
       (at 135.89 78.74 0)
       (effects
@@ -2012,12 +2012,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "deaa3d9d-a9ed-4fa7-92b6-d1dc7443631a"))
+      (uuid "c3a8ad67-25c0-450a-a90c-e11c00b4079c"))
     (pin "2"
-      (uuid "a1b5fb4d-9151-4f8a-a778-e58c36d2abb1"))
+      (uuid "7b7afedf-50da-46ab-93fa-b0362693ca2d"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R6")
           (unit 1)))))
   (global_label "EN"
@@ -2028,7 +2028,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a83861ef-7165-46a0-a1ca-6899eb662705")
+    (uuid "9e3157d5-384e-4c5b-8589-ab6725b58135")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 135.89 88.9 0)
       (effects
@@ -2043,7 +2043,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "10e8ca7e-05b2-4d65-8720-37e3e801e34e")
+    (uuid "ab9656a7-f495-40f0-86f0-44578e7f7db7")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 135.89 96.52 0)
       (effects
@@ -2057,7 +2057,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "8f27317c-036f-456f-ac2d-d77cbb3ea620")
+    (uuid "c4b70a7f-bd56-4373-bf79-efb2d5fa6cad")
     (property "Reference" "C3"
       (at 176.53 78.74 0)
       (effects
@@ -2084,12 +2084,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "c48a96c6-2a18-4652-8b45-f353f8bbc991"))
+      (uuid "ffb994b2-6d40-4362-8cb8-f4de4d26d07a"))
     (pin "2"
-      (uuid "c76d9e97-de94-4b93-850d-e1150e7ee316"))
+      (uuid "c362a7f6-8022-4b81-8dd5-490c0a979c4e"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "C3")
           (unit 1)))))
   (global_label "VBUS_OUT"
@@ -2100,7 +2100,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "99d34ad3-d2d7-4d55-be89-33f250d1d379")
+    (uuid "a58c7cd4-432d-47a7-a576-48e2d1e53a0f")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 176.53 88.9 0)
       (effects
@@ -2115,7 +2115,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "26994978-e14f-4026-b7c0-f7122572a08a")
+    (uuid "33a05bcb-9598-47c2-858e-e84516c6f026")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 176.53 96.52 0)
       (effects
@@ -2129,7 +2129,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "2a412ed8-8479-40ea-9ca9-73599211fd0f")
+    (uuid "dc0f93be-4112-431d-bf27-af8c012a3d19")
     (property "Reference" "R7"
       (at 199.39 30.48 0)
       (effects
@@ -2156,12 +2156,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "383a173b-b3d6-491e-8c99-9c6fc88c3271"))
+      (uuid "95a77fc9-1a3f-4919-b1ab-8054cd045a36"))
     (pin "2"
-      (uuid "e288d6ca-d97f-482c-aafa-c47002554181"))
+      (uuid "45d83b1a-e84a-4121-a27b-fdb8be567663"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R7")
           (unit 1)))))
   (global_label "VBUS_OUT"
@@ -2172,7 +2172,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e76141d5-7417-4fae-ad24-f9b5c08b763a")
+    (uuid "e9871052-28d2-4b65-8bcc-207560109977")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 199.39 40.64 0)
       (effects
@@ -2187,7 +2187,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "e259b863-9caa-427b-ba9c-6498e704d1d7")
+    (uuid "bb51bca6-4fd2-4a70-9eb8-c659a7b9afa5")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 199.39 48.26 0)
       (effects
@@ -2201,7 +2201,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6c2aeb20-76df-4d93-9af7-f46753cef0ad")
+    (uuid "c0e8fe41-5b1d-4430-926c-725cc296be6c")
     (property "Reference" "D1"
       (at 199.39 62.23 90)
       (effects
@@ -2212,7 +2212,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
       (at 199.39 76.2 90)
       (effects
         (font
@@ -2222,18 +2222,18 @@
       (effects
         (font
           (size 1.27 1.27)) hide))
-    (property "LCSC" "C12624"
+    (property "LCSC" "C2297"
       (at 199.39 76.2 90)
       (effects
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "76b59d3f-2413-46da-bca6-a5dcc6d86469"))
+      (uuid "95682e9c-a4f3-44b7-8143-aea03d260802"))
     (pin "2"
-      (uuid "b1175e83-96a1-4efb-84c9-4722b2b91872"))
+      (uuid "2163b143-1972-4032-ac1c-5e2ef9af5998"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "D1")
           (unit 1)))))
   (global_label "GND"
@@ -2244,7 +2244,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "5262ae31-0e36-4a78-a0c1-88da6d218ea6")
+    (uuid "f5d44354-38a6-4163-a2d0-57412a3f2858")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 199.39 80.01 0)
       (effects
@@ -2259,7 +2259,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "1effbc5b-c7e6-4778-aa3a-90910f205598")
+    (uuid "ff6a0a7e-4f45-4aef-8c3a-226c45c00a4c")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 199.39 72.39 0)
       (effects
@@ -2273,7 +2273,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "402fec74-bca1-4ba1-bf1b-d9b57510dd27")
+    (uuid "aef60231-0871-41f4-a3a9-a8020abde878")
     (property "Reference" "R8"
       (at 213.36 30.48 0)
       (effects
@@ -2300,12 +2300,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "a057c359-00e5-4cce-86a8-f32d84ccb71e"))
+      (uuid "c93f4acb-b3d7-4282-9a2f-64090e81245f"))
     (pin "2"
-      (uuid "a2a3d90d-080c-4774-b396-b9bd85007284"))
+      (uuid "88e0d0dd-5f59-400f-8836-1495a6bf1c7b"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R8")
           (unit 1)))))
   (global_label "VBUS_IN"
@@ -2316,7 +2316,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "101ecefe-da9f-4555-a70a-24d293739810")
+    (uuid "04d2df24-9f1c-4d48-b5b2-b6cea9a06b5e")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 213.36 40.64 0)
       (effects
@@ -2331,7 +2331,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ca94483e-b795-4899-a7ce-092698324404")
+    (uuid "cf2ca188-18ed-4be5-83ec-9e1b58257e3b")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 213.36 48.26 0)
       (effects
@@ -2345,7 +2345,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9c8ff0c2-b6fa-431b-a61c-34c90382e01e")
+    (uuid "bdcc4d81-2cfa-4942-acd8-b165deb44d2c")
     (property "Reference" "D2"
       (at 213.36 62.23 90)
       (effects
@@ -2372,12 +2372,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "94c90370-62f7-49e6-8ac3-1dffd4712ef1"))
+      (uuid "c98aea0e-9fe6-46dd-a6a2-25b17b49d4a9"))
     (pin "2"
-      (uuid "6549b6a2-b352-4c46-bdac-ca215b0bf18c"))
+      (uuid "cefdacf0-5322-49b3-b35d-ca89a37c0ed7"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "D2")
           (unit 1)))))
   (global_label "FAULT"
@@ -2388,7 +2388,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ecb62295-fc77-4e7e-af44-8d9e6ace6319")
+    (uuid "bc8475db-71c2-4a4d-b7b5-cf0390c2ac6e")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 213.36 80.01 0)
       (effects
@@ -2403,7 +2403,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8a5ae57c-1eac-4b47-a39a-c05b20df0334")
+    (uuid "0d9dc60e-75b4-4e90-abde-c676bbc66296")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 213.36 72.39 0)
       (effects
@@ -2417,7 +2417,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9eacd674-4249-410c-826c-a011044ae650")
+    (uuid "94e483a9-009c-4a47-860f-1d0b9cae1bd4")
     (property "Reference" "SW1"
       (at 148.59 127 0)
       (effects
@@ -2444,34 +2444,34 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "2"
-      (uuid "7b977210-5e6c-4aeb-9b7d-ebc75b355307"))
+      (uuid "01b98f1c-3d3d-4ebd-95e0-96fa0eb0f1c4"))
     (pin "1"
-      (uuid "76fdfb98-9e55-47b7-a62e-9f97df5e5fcc"))
+      (uuid "1c56add3-b0f1-4341-b9c7-78d809a1d77c"))
     (pin "3"
-      (uuid "efef6614-1c91-42f7-949f-315521a7b419"))
+      (uuid "71aabcdd-d607-4b90-bb97-f10280023f16"))
     (pin "5"
-      (uuid "f398ffc0-7a59-4fbb-87ce-f2b197331d88"))
+      (uuid "9bd500f4-b3f3-463a-8eae-0a64d0bce85c"))
     (pin "4"
-      (uuid "be0a210b-c699-4f53-8371-07516b8cb227"))
+      (uuid "990228cc-f7e3-4b22-b03d-690db02b1edc"))
     (pin "6"
-      (uuid "be46a4ff-052e-4460-9464-e7ebb6dfc7bc"))
+      (uuid "64fcccb4-f132-4995-8a85-bddd1b836467"))
     (pin "8"
-      (uuid "fd1e20bf-0f30-4cbe-9be7-2d2a82896bcd"))
+      (uuid "6bd049e5-abf4-43d4-8bc6-58b1eee91b88"))
     (pin "7"
-      (uuid "ad6ebf48-6d6d-461d-9735-4640674a06bc"))
+      (uuid "3f6692df-1059-41a3-9664-551afdf33040"))
     (pin "9"
-      (uuid "41852437-e488-4462-8c40-8ee665daef08"))
+      (uuid "98bf08a6-3a0f-44a9-a724-dbd3fa77f48c"))
     (pin "11"
-      (uuid "16b99144-6ed8-4bcc-801e-d61e83c7cbf0"))
+      (uuid "445835b3-c238-4904-b969-6a0ade022379"))
     (pin "10"
-      (uuid "5d32bc44-df76-4a90-9b4c-5b0fc2339fd8"))
+      (uuid "7c7fa362-ac2c-4546-9ef1-8de57e54aa8d"))
     (pin "12"
-      (uuid "2ae7e1a2-43a3-421d-a83a-29ddea869185"))
+      (uuid "dd37bc99-3d0e-44d1-b5d5-40ba641154e7"))
     (pin "13"
-      (uuid "2fa67777-ffd6-4d88-8c82-7321b111105b"))
+      (uuid "69a3773f-5794-4e1c-9786-74295485beff"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "SW1")
           (unit 1)))))
   (global_label "DP_HOST"
@@ -2482,7 +2482,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ddc0e391-8e57-4a15-b4f3-08ca22a9f183")
+    (uuid "63cd6c24-b141-4aa0-a774-115051e6d006")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 140.97 132.08 0)
       (effects
@@ -2491,7 +2491,7 @@
         (justify right) hide)))
   (no_connect
     (at 156.21 130.81)
-    (uuid "94322659-fb7c-421e-90d6-fbc9f0903845"))
+    (uuid "714a070b-ba56-4ebe-861c-00ae63a3e09f"))
   (global_label "DP_DEV"
     (shape passive)
     (at 156.21 133.35 0)
@@ -2500,7 +2500,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d43fbbcd-df78-4c13-a598-bec8d5ea315d")
+    (uuid "1d758978-b9f5-479e-8a3e-3ef1bf4732f4")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 156.21 133.35 0)
       (effects
@@ -2509,13 +2509,13 @@
         (justify left) hide)))
   (no_connect
     (at 140.97 139.7)
-    (uuid "4dbd4070-78eb-44cf-8597-fc271acfc811"))
+    (uuid "0234c4db-4455-4282-b795-ef8e34c28e43"))
   (no_connect
     (at 156.21 138.43)
-    (uuid "37fddc30-7fef-4596-8f55-66802014d022"))
+    (uuid "1b960277-4a7d-4c4e-8e0d-45dd85062abb"))
   (no_connect
     (at 156.21 140.97)
-    (uuid "4846566a-029f-45a2-847d-624fc7a01506"))
+    (uuid "25a0247f-5da7-4a5e-b38c-14f9f6dc44a8"))
   (global_label "DM_HOST"
     (shape passive)
     (at 140.97 147.32 180)
@@ -2524,7 +2524,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "26d28a9c-0819-4758-b74a-cf04865ea8bd")
+    (uuid "376f1d86-886b-4d21-828f-0a673621d7bb")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 140.97 147.32 0)
       (effects
@@ -2533,7 +2533,7 @@
         (justify right) hide)))
   (no_connect
     (at 156.21 146.05)
-    (uuid "4161c09a-7666-4113-8a8d-cdbd20b557e3"))
+    (uuid "623eb82a-2466-479d-924c-3deb6c54ba0a"))
   (global_label "DM_DEV"
     (shape passive)
     (at 156.21 148.59 0)
@@ -2542,7 +2542,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e2e4d363-caca-4fc2-8b13-fbdc30e5bc01")
+    (uuid "a1b4467e-1322-4022-a358-a2f2f6bb58c8")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 156.21 148.59 0)
       (effects
@@ -2557,7 +2557,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "58cc6255-f776-4b37-b84b-a794c081b394")
+    (uuid "9b9df399-4548-4df4-a413-72bf27042cdf")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 140.97 154.94 0)
       (effects
@@ -2572,7 +2572,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "84b2a081-9540-4abc-845a-c89aaebefdae")
+    (uuid "04129564-838a-4fe7-aa3a-bff5c6af0018")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 156.21 153.67 0)
       (effects
@@ -2587,7 +2587,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e97e90c9-a3c7-4f42-9fd6-4e487837f07a")
+    (uuid "9ddd86d8-2ce1-4cb2-bd89-aed236ad0180")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 156.21 156.21 0)
       (effects
@@ -2602,7 +2602,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "552abacd-edbc-4f60-9a0d-d6839663e3ea")
+    (uuid "1889e97c-5772-4dff-81d0-18a30c963879")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 148.59 165.1 0)
       (effects
@@ -2615,7 +2615,7 @@
       (font
         (size 1.27 1.27))
       (justify left bottom))
-    (uuid "e929bea9-ed3a-4c2c-8cfd-86fde09e41cd"))
+    (uuid "2eb6f185-b34d-4e8a-8f25-f25b456964e6"))
   (symbol
     (lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
     (at 232.41 101.6 0)
@@ -2623,7 +2623,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9a081d5c-93d9-454a-9c6c-8ecfa63162db")
+    (uuid "745b3015-2f73-4fad-8584-2984388a102f")
     (property "Reference" "J2"
       (at 232.41 82.55 0)
       (effects
@@ -2650,38 +2650,38 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "A1"
-      (uuid "1e28b136-5b9e-4dec-a93c-e8571d8bcfed"))
+      (uuid "3b302e3b-4459-42f5-b3f9-1e667d1f1af0"))
     (pin "A12"
-      (uuid "0adbf9f4-d70a-49dd-af71-e9a43e2b9516"))
+      (uuid "152d4181-3b8d-495d-8527-693d60e5654b"))
     (pin "A4"
-      (uuid "c0ef47e1-b883-43a2-ac9e-c63a91490631"))
+      (uuid "616d27e1-7286-4bae-8b61-44f0efbea26e"))
     (pin "A5"
-      (uuid "b0d64748-5761-446a-a0e9-9ad7ec7f8913"))
+      (uuid "08493286-d7a0-432e-803b-630e0dfea6ac"))
     (pin "A6"
-      (uuid "486bc3ad-dbde-43cd-b84c-ded56551ad49"))
+      (uuid "fa71f67d-2040-4dc9-9836-34fc23ca0054"))
     (pin "A7"
-      (uuid "e5545e3f-b93d-48d4-99c3-5055f5314c4e"))
+      (uuid "b78cb31d-56a2-444c-8663-e8b84f27411e"))
     (pin "A9"
-      (uuid "48c52b83-e1c0-42bb-808f-2e1311f221b6"))
+      (uuid "d5663f11-9c50-43a2-beb7-2cc263a4d2be"))
     (pin "B1"
-      (uuid "b0496e30-7419-4c02-8e75-af01db9bd266"))
+      (uuid "cfde1b30-fb33-46b0-9ca0-faddd43bf4b7"))
     (pin "B12"
-      (uuid "9040eb68-5a11-48b5-839c-8650822e9432"))
+      (uuid "eaa37e3a-7bd8-44eb-9e7d-1aa2a245d571"))
     (pin "B4"
-      (uuid "bdb1941c-0156-4f22-88e2-9e9ecea4a69a"))
+      (uuid "fc25e4e1-0a40-4ba7-8ab0-822a9293f066"))
     (pin "B5"
-      (uuid "d1ef6049-aa22-4d67-a6fd-a897d3618e17"))
+      (uuid "ffaec226-da75-4680-9a24-ff6a462ddb58"))
     (pin "B6"
-      (uuid "d9c56ff1-e3db-4caf-97dc-9d497abb5e06"))
+      (uuid "86b08ff1-1a71-4ca9-986a-44ffc7c50a29"))
     (pin "B7"
-      (uuid "436f98b2-ed92-4665-82fc-27d33a3fcbcb"))
+      (uuid "ea5dc103-8bb5-451f-a400-e618ed988706"))
     (pin "B9"
-      (uuid "783830f2-bfb6-4045-b868-377bcf9f543d"))
+      (uuid "a0b2a2ec-f598-40b5-9449-4ba95794bf3f"))
     (pin "S1"
-      (uuid "2c97c3ab-85d1-4ef1-ba66-6ecca378a334"))
+      (uuid "3ab125fe-5fad-4a57-86cb-f632c0e6c2ee"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "J2")
           (unit 1)))))
   (global_label "GND"
@@ -2692,7 +2692,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "28d48e9c-2cfa-48d8-80fd-b9275e8a43e7")
+    (uuid "e2bed820-341a-419d-bbd9-6a91e24cd80e")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 232.41 124.46 0)
       (effects
@@ -2707,7 +2707,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "89bd7296-21b3-4d9d-8979-0ec19ccec77e")
+    (uuid "f119f710-55d3-4b41-bef4-f6df3ac7da09")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 86.36 0)
       (effects
@@ -2722,7 +2722,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fe63498c-cd8d-4ea4-abf8-eb9442458da9")
+    (uuid "6e0a3bd7-b926-4fc5-b04d-879086f97598")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 91.44 0)
       (effects
@@ -2737,7 +2737,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "2448d69e-3dfc-4a6f-9ceb-9f7d1138f4dc")
+    (uuid "0e4a2f1c-aef3-4897-ba98-2ad74c22817d")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 104.14 0)
       (effects
@@ -2752,7 +2752,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d3746d93-8a5a-4f21-bc55-f668a0b7fc5b")
+    (uuid "d8cd9881-9b95-4665-aea2-9fbe21a270e0")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 99.06 0)
       (effects
@@ -2767,7 +2767,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "87c5530d-27ab-4da5-9ed7-317af7f3cf0b")
+    (uuid "c4705c29-779b-4bc2-af38-d5d921646c3f")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 93.98 0)
       (effects
@@ -2782,7 +2782,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "76903a83-a0cc-406b-9adc-cac4d073d052")
+    (uuid "31c0bccf-d8d4-4ecf-93dc-a0afb04acf68")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 106.68 0)
       (effects
@@ -2797,7 +2797,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "78339906-08e6-4e26-bade-5c3eabfd5c0d")
+    (uuid "d8fcb32b-847b-4361-87b8-ce53b8f8aab7")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 247.65 101.6 0)
       (effects
@@ -2812,7 +2812,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "c417dba1-d8fb-4eac-a258-8e8954946e1c")
+    (uuid "ae711bc0-2004-435a-96e1-bc9fd15f4252")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 224.79 124.46 0)
       (effects
@@ -2825,7 +2825,7 @@
       (font
         (size 1.8 1.8))
       (justify left bottom))
-    (uuid "b4b8ced5-7c38-4395-8945-2234ec9f18e1"))
+    (uuid "c4c9686c-6159-4925-9f4f-70038b4b02cd"))
   (symbol
     (lib_id "Device:R")
     (at 269.24 132.08 0)
@@ -2833,7 +2833,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "73dcf287-1c5b-42f7-a756-4b9e36ae7b0e")
+    (uuid "e55d3dc0-2be8-4d16-b79c-ca2f3b628cbe")
     (property "Reference" "R3"
       (at 269.24 118.11 0)
       (effects
@@ -2860,12 +2860,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "cc510567-ae18-49e8-96ca-d959e88cdf7d"))
+      (uuid "a4548738-5d6a-4bc5-8e7c-d9585afedc30"))
     (pin "2"
-      (uuid "035adf48-a09d-4e39-800f-33a54d7f5e20"))
+      (uuid "8dd264f2-cf43-4fea-a77b-b3b762f97d2a"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R3")
           (unit 1)))))
   (global_label "VBUS_OUT"
@@ -2876,7 +2876,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "7d3eb5f6-e61a-4ca9-bc74-cf5241f46405")
+    (uuid "7a373a1c-f881-4f70-ae5c-be500e7a260a")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 269.24 128.27 0)
       (effects
@@ -2891,7 +2891,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "98642a9e-a13d-478d-9af5-b1c94bdc9178")
+    (uuid "59d45b65-da19-4bfc-8a37-67d775b71f49")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 269.24 135.89 0)
       (effects
@@ -2905,7 +2905,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4017e9cb-8fc1-47f4-95b9-e475ef6c9eb2")
+    (uuid "0ae9ec64-9076-4841-9479-aa432d3a30ec")
     (property "Reference" "R4"
       (at 279.4 118.11 0)
       (effects
@@ -2932,12 +2932,12 @@
         (font
           (size 1.27 1.27)) hide))
     (pin "1"
-      (uuid "f3ac9d93-0d86-4ad7-ad67-b9598de8d054"))
+      (uuid "d4231884-63d3-459d-bd64-b47d19bee45d"))
     (pin "2"
-      (uuid "dda63f65-c130-4575-b434-22867c44c02b"))
+      (uuid "bde27ce2-cb92-4306-9c8d-27440a5255da"))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "R4")
           (unit 1)))))
   (global_label "VBUS_OUT"
@@ -2948,7 +2948,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "6fc96d19-6b90-4d7a-a0d7-45179855eb31")
+    (uuid "fc9acca7-d976-4063-91ec-19e5fd3d0d63")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 279.4 128.27 0)
       (effects
@@ -2963,7 +2963,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "9f33bfbe-caf1-4422-bd19-08c0fe74ed99")
+    (uuid "bffee1c9-9965-4f33-b777-9b3f858d988d")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 279.4 135.89 0)
       (effects
@@ -2976,7 +2976,7 @@
       (font
         (size 1.27 1.27))
       (justify left bottom))
-    (uuid "bdb8f5b8-2297-43e9-ac7f-8b4be77205dd"))
+    (uuid "2641a574-0283-4c59-ac31-2d51d8040076"))
   (symbol
     (lib_id "Mechanical:MountingHole")
     (at 30.48 165.1 0)
@@ -2984,7 +2984,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3df04dd3-f19e-4468-b51e-6451da68c423")
+    (uuid "50a8b7b3-f423-4f58-a066-0932b6e2a6f4")
     (property "Reference" "H1"
       (at 30.48 161.29 0)
       (effects
@@ -3007,7 +3007,7 @@
           (size 1.27 1.27)) hide))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "H1")
           (unit 1)))))
   (symbol
@@ -3017,7 +3017,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9838dd19-5d31-4434-8c5a-e06342b2af6e")
+    (uuid "b17bbf44-ef9c-44c0-9aee-dc420b101a39")
     (property "Reference" "H2"
       (at 40.64 161.29 0)
       (effects
@@ -3040,7 +3040,7 @@
           (size 1.27 1.27)) hide))
     (instances
       (project "usb_c_switch"
-        (path "/ea892a40-6d5f-43ed-bbc3-2cf15eb504c7"
+        (path "/2027f828-bec8-4dac-9890-6d283d6367e2"
           (reference "H2")
           (unit 1)))))
   (text "USB 2.0 only.  5 V only.  About 1 A."
@@ -3049,7 +3049,7 @@
       (font
         (size 1.8 1.8))
       (justify left bottom))
-    (uuid "d24b714d-d211-49ff-82ba-a7acf7c464a9"))
+    (uuid "a27dcf88-c5ad-4d9e-97ed-5477b5cd1c87"))
   (sheet_instances
     (path "/"
       (page "1"))))
