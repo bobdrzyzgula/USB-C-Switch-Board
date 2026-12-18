@@ -1,0 +1,14 @@
+References,Qty,Value,Package,Part / notes
+C1,1,1uF,0805,"X5R or X7R, 10 V or more"
+C2 C4,2,100nF,0805,"X7R, 16 V or more"
+C3,1,10uF,0805,"X5R or X7R, 16 V or more (keeps more of its capacitance at 5 V)"
+D1,1,green ON,0805,"any 0805 indicator LED, about 2 mA here"
+D2,1,red FAULT,0805,"any 0805 indicator LED, about 2 mA here"
+J1 J2,2,GCT USB4085-GF-A,USB_C_Receptacle_GCT_USB4085_GCT_pads,GCT USB4085-GF-A
+R1 R2,2,5.1k,0805,"1%, 1/8 W or more"
+R3 R4,2,56k,0805,"1%, 1/8 W or more"
+R5,1,24.9k 1%,0805,"1%, 1/8 W or more"
+R6,1,100k,0805,"1%, 1/8 W or more"
+R7 R8,2,1k,0805,"1%, 1/8 W or more"
+SW1,1,EG4208A,SW_E-Switch_EG4208A_4PDT_Angled,E-Switch EG4208A
+U1,1,AP22653W6-7,SOT-23-6 (SOT26),Diodes AP22653W6-7

@@ -10,6 +10,10 @@ switch, which you solder yourself.
 
 Status: designed; not yet built or tested.
 
+A version for hand soldering, with through-hole USB-C connectors, a Diodes
+AP22653 power switch and 0805 parts from DigiKey, is in
+[`hand-solder/`](hand-solder/README.md).
+
 Written by Claude at R. Drzyzgula's direction. MIT license.
 
 ## What it does
